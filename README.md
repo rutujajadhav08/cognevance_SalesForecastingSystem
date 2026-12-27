@@ -6,7 +6,7 @@ Forecasting monthly retail sales using four years of historical data, with trend
 Analyse historical sales, understand monthly and yearly trends, and forecast the next six months to support stock and promotion planning.
 
 ## Dataset
-- Source: [dataset name, author and Kaggle link]
+- Source: https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
 - [rows] orders, 3 January 2014 to 30 December 2017 (48 months)
 - Key columns: Order Date, Sales, Category, Region
 
@@ -52,4 +52,4 @@ cognevance_SalesForecastingSystem/
     └── figures/
 
 ## Author
-[Your name]
+Rutuja Jadhav
